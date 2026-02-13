@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Screen 1: Lock Screen -->
+        <div id="lock-screen" class="screen active">
+            <h1>🔒 Restricted Area</h1>
+            <p>Enter our anniversary date to proceed</p>
+            <input type="date" id="anniversary-input">
+            <button onclick="checkDate()">Unlock ❤️</button>
+            <p id="error-message" class="error"></p>
+        </div>
+
+        <!-- Screen 2: Proposal Screen -->
+        <div id="proposal-screen" class="screen hidden">
+            <h1>Will you be my Valentine? 🌹</h1>
+            <div class="buttons">
+                <button id="yes-btn" onclick="showSuccess()">Yes</button>
+                <button id="no-btn" onclick="handleNoClick()">No</button>
+            </div>
+        </div>
+
+        <!-- Screen 3: Success Screen -->
+        <div id="success-screen" class="screen hidden">
+            <h1>Yay! I love you! 💖</h1>
+            <p>Happy Valentine's Day, my love!</p>
+            <div class="heart-animation">❤️</div>
+        </div>
+    </div>
+
+    <!-- Confetti Effect Script (optional, but nice) -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
